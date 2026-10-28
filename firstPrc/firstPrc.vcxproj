@@ -139,7 +139,15 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="ClassesForProblemFifteen.cpp" />
     <ClCompile Include="firstPrc.cpp" />
+    <ClCompile Include="IntroProblems.cpp" />
+    <ClCompile Include="WorkSpace.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ClassesForProblemFifteen.h" />
+    <ClInclude Include="IntroProblems.h" />
+    <ClInclude Include="WorkSpace.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
