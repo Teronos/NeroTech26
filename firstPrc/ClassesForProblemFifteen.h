@@ -42,12 +42,12 @@ namespace IntroProblems {
 	class Director : public Employee {
 	public:
 		Director(const std::string& firstName, const std::string& secondName,
-			unsigned id, double salary, std::vector<unsigned>* debts);
+			unsigned id, double salary, std::vector<unsigned>& debts);
 		bool checkPromises() const;
 		void addDebt(unsigned id);
 
 	private:
-		std::vector<unsigned>* debts_; // tbd: std::reference_wrapper
+		std::reference_wrapper<std::vector<unsigned>> debts_;
 	};
 
 	class Company {

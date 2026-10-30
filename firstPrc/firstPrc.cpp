@@ -44,7 +44,7 @@ namespace {
 
 		double unsafeDistanceTo(this const auto& self, const GeomPoint& other) {
 			//for (auto[self_cord, other_cord] : std::ranges::zip_view(self.cords_, other.cords_ ))
-			auto sqSum = 0;
+			auto sqSum = 0.0;
 			for (auto i = 0; i < self.cords_.size(); i++) {
 				auto delta = self.cords_[i] - other.cords_[i];
 				sqSum += delta * delta;// need use std::pow
@@ -86,8 +86,8 @@ int main()
 	auto pt2 = GeomPoint{ { 1, 1 } };
 
 	auto result = pt1.distanceTo(pt2);
-
 	auto v = pt2 - pt1;
+
 
 	WorkSpace::testWorkSpace();
 	IntroProblems::runProblemFromCLI();

@@ -32,16 +32,15 @@ Promise& Employee::promise() {
 }
 
 Director::Director(const std::string& firstName, const std::string& secondName,
-	unsigned id, double salary, std::vector<unsigned>* debts) :
-	Employee(firstName, secondName, id, salary), debts_(debts) {
-}
+	unsigned id, double salary, std::vector<unsigned>& debts) :
+	Employee(firstName, secondName, id, salary), debts_(debts) {}
 
 bool Director::checkPromises() const {
-	return promise_.isSalaryFilled() && debts_->empty();
+	return promise_.isSalaryFilled() && debts_.get().empty();
 }
 
 void Director::addDebt(unsigned id) {
-	debts_->push_back(id);
+	debts_.get().push_back(id);
 }
 
 
@@ -52,7 +51,7 @@ bool Company::createDirector(const std::string& firstName, const std::string& se
 	if (director_)
 		return false;
 
-	director_ = { firstName, secondName, id, salary, &debts_ };
+	director_ = { firstName, secondName, id, salary, debts_ };
 	return true;
 }
 
