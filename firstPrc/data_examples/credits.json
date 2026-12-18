@@ -1,0 +1,96 @@
+
+{
+  "dataset": "credit_approval",
+  "data": [
+    {
+      "id": 1,
+      "age": 25,
+      "salary": 30000,
+      "credit_history": 0,
+      "loan_amount": 15000,
+      "employment_years": 1,
+      "approved": 0
+    },
+    {
+      "id": 2,
+      "age": 35,
+      "salary": 70000,
+      "credit_history": 1,
+      "loan_amount": 20000,
+      "employment_years": 8,
+      "approved": 1
+    },
+    {
+      "id": 3,
+      "age": 42,
+      "salary": 90000,
+      "credit_history": 1,
+      "loan_amount": 30000,
+      "employment_years": 12,
+      "approved": 1
+    },
+    {
+      "id": 4,
+      "age": 22,
+      "salary": 25000,
+      "credit_history": 0,
+      "loan_amount": 30000,
+      "employment_years": 0,
+      "approved": 0
+    },
+    {
+      "id": 5,
+      "age": 30,
+      "salary": 50000,
+      "credit_history": 1,
+      "loan_amount": 15000,
+      "employment_years": 5,
+      "approved": 1
+    },
+    {
+      "id": 6,
+      "age": 28,
+      "salary": 35000,
+      "credit_history": 0,
+      "loan_amount": 25000,
+      "employment_years": 2,
+      "approved": 0
+    },
+    {
+      "id": 7,
+      "age": 45,
+      "salary": 85000,
+      "credit_history": 1,
+      "loan_amount": 40000,
+      "employment_years": 15,
+      "approved": 1
+    },
+    {
+      "id": 8,
+      "age": 32,
+      "salary": 40000,
+      "credit_history": 1,
+      "loan_amount": 50000,
+      "employment_years": 3,
+      "approved": 0
+    },
+    {
+      "id": 9,
+      "age": 50,
+      "salary": 100000,
+      "credit_history": 1,
+      "loan_amount": 35000,
+      "employment_years": 20,
+      "approved": 1
+    },
+    {
+      "id": 10,
+      "age": 27,
+      "salary": 28000,
+      "credit_history": 0,
+      "loan_amount": 10000,
+      "employment_years": 1,
+      "approved": 0
+    }
+  ]
+}

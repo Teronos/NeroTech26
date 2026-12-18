@@ -1,0 +1,127 @@
+
+{
+  "dataset": "customer_clustering",
+  "data": [
+    {
+      "id": 1,
+      "age": 22,
+      "annual_income": 25000,
+      "purchases_per_month": 2,
+      "average_purchase": 500,
+      "loyalty_score": 3
+    },
+    {
+      "id": 2,
+      "age": 25,
+      "annual_income": 28000,
+      "purchases_per_month": 3,
+      "average_purchase": 700,
+      "loyalty_score": 4
+    },
+    {
+      "id": 3,
+      "age": 24,
+      "annual_income": 30000,
+      "purchases_per_month": 2,
+      "average_purchase": 600,
+      "loyalty_score": 3
+    },
+    {
+      "id": 4,
+      "age": 29,
+      "annual_income": 35000,
+      "purchases_per_month": 4,
+      "average_purchase": 800,
+      "loyalty_score": 5
+    },
+    {
+      "id": 5,
+      "age": 27,
+      "annual_income": 32000,
+      "purchases_per_month": 3,
+      "average_purchase": 750,
+      "loyalty_score": 4
+    },
+    {
+      "id": 6,
+      "age": 35,
+      "annual_income": 70000,
+      "purchases_per_month": 8,
+      "average_purchase": 2500,
+      "loyalty_score": 9
+    },
+    {
+      "id": 7,
+      "age": 40,
+      "annual_income": 85000,
+      "purchases_per_month": 10,
+      "average_purchase": 3000,
+      "loyalty_score": 10
+    },
+    {
+      "id": 8,
+      "age": 38,
+      "annual_income": 75000,
+      "purchases_per_month": 7,
+      "average_purchase": 2200,
+      "loyalty_score": 8
+    },
+    {
+      "id": 9,
+      "age": 42,
+      "annual_income": 90000,
+      "purchases_per_month": 9,
+      "average_purchase": 2800,
+      "loyalty_score": 9
+    },
+    {
+      "id": 10,
+      "age": 37,
+      "annual_income": 80000,
+      "purchases_per_month": 8,
+      "average_purchase": 2700,
+      "loyalty_score": 9
+    },
+
+    {
+      "id": 11,
+      "age": 50,
+      "annual_income": 45000,
+      "purchases_per_month": 1,
+      "average_purchase": 400,
+      "loyalty_score": 2
+    },
+    {
+      "id": 12,
+      "age": 55,
+      "annual_income": 50000,
+      "purchases_per_month": 2,
+      "average_purchase": 450,
+      "loyalty_score": 2
+    },
+    {
+      "id": 13,
+      "age": 48,
+      "annual_income": 55000,
+      "purchases_per_month": 1,
+      "average_purchase": 600,
+      "loyalty_score": 3
+    },
+    {
+      "id": 14,
+      "age": 60,
+      "annual_income": 60000,
+      "purchases_per_month": 2,
+      "average_purchase": 500,
+      "loyalty_score": 2
+    },
+    {
+      "id": 15,
+      "age": 52,
+      "annual_income": 48000,
+      "purchases_per_month": 1,
+      "average_purchase": 350,
+      "loyalty_score": 1
+    }
+  ]
+}
