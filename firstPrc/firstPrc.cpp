@@ -104,7 +104,7 @@ namespace {
 	
 	// tbd: refactor with dummyOpt
 	void validateDummyComplexOpt() {
-		auto poly = Polynom<ComplexNumer>({  29 ,  4 ,1  });
+		auto poly = Polynom<ComplexNumer>({  29,  4, 1  });
 
 		auto targetSquare = [&](auto x) -> double
 			{
@@ -167,6 +167,22 @@ namespace {
 		return std::nullopt;
 	}
 
+	void from_json(const json& j, data::BankInfoAboutUser& value) {
+
+		/*
+		 "id": 1,
+      "age": 25,
+      "salary": 30000,
+      "credit_history": 0,
+      "loan_amount": 15000,
+      "employment_years": 1,
+      "approved": 0
+		*/
+
+		value.id_ = j.at("id").get<unsigned>();
+		value.creditHistory_ = j.at("id").get<bool>();
+	}
+
 	void from_json(const json& j, data::MarketPlaceUser& value) {
 		value.setId(j.at("id").get<long unsigned>());
 		value.setAge(j.at("age").get<double>());
@@ -176,7 +192,9 @@ namespace {
 		value.setLoyaltyScore(j.at("loyalty_score").get<unsigned>());
 	}
 
-	void validateMarketPlacePredictAge() {
+
+	std::vector<data::MarketPlaceUser> loadUsers()
+	{
 		constexpr auto pathPrefix = "C:/Users/teronos/source/repos/firstPrc/firstPrc/data_examples/";
 		constexpr auto keyData = "data";
 		if (auto data = loadDataFrom(
@@ -188,12 +206,19 @@ namespace {
 				from_json(rawUser, user);
 				users[index] = user;
 			}
-			std::vector<double> weigts{ 100, 1, 100, 100, 1000 };
+			return users;
+		}
+		return {};
+	}
+
+	void validateMarketPlacePredictAge()
+	{
 			data::UserWithoutAge tUser{ 16, 60'000, 5, 12'000, 2 };
+			std::vector<double> weigts{ 100, 1, 100, 100, 1000 };
+			auto users = loadUsers();//tbd: maby option or test empty vector;
 			auto age = tUser.predictAge(users, 4, weigts);
 			assert(age > 20);
 			assert(age < 50);
-		}
 	}
 }
 

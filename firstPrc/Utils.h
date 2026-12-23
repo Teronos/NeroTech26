@@ -8,41 +8,6 @@
 
 namespace math
 {
-	class Double{
-	public:
-		Double(double value = 0) : value_(value) {}
-		Double operator+(const Double& other) const {
-			return Double{ value_ + other.value_ };
-		}
-
-		Double operator*(const Double& other) const {
-			return Double{ value_ * other.value_ };
-		}
-		
-		Double powI(unsigned pow) const {
-			return Double{ std::pow(value_, pow) };
-		}
-
-		bool operator==(double other) const {
-			return value_ == other;
-		}
-
-		bool operator<=(double other) const {
-			return value_ <= other;
-		}
-
-		bool operator==(const Double& other) const {
-			return value_ == other.value_;
-		}
-
-		double abs() const {
-			return std::abs(value_);
-		}
-		
-	private:
-		double value_;
-	};
-
 	class ComplexNumer {
 	public:
 		ComplexNumer(double real = 0, double imag = 0);
@@ -66,7 +31,7 @@ namespace math
 	concept Number = requires(T num) {
 		{ T{} } -> std::same_as<T>;
 		{ num + num } -> std::same_as<T>;
-		{ num* num } -> std::same_as<T>;
+		{ num * num } -> std::same_as<T>;
 	};
 
 	template <Number T>

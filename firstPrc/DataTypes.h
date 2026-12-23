@@ -7,15 +7,36 @@ using namespace math;
 
 namespace data {
 
-	struct BankInfoUser {
-		unsigned id;
-		double age;
-		double salary;
-		bool creditHistory;
-		double loanAmount;
-		unsigned emplymentYears;
-		bool approved;
+	struct UserInfo {
+	public:
+		UserInfo(unsigned id, double age, double salary, bool creditHistory,
+			double loanAmount, unsigned empYears_);
+
+		//tbd: maybe template function
+		GeomPoint toGeomPoint() const;
+
+	//protected:
+		unsigned id_;
+		double age_;
+		double salary_;
+		bool creditHistory_;
+		double loanAmount_;
+		unsigned empYears_;
 	};
+
+	struct BankInfoAboutUser : UserInfo {
+	public:
+		BankInfoAboutUser(unsigned id, double age, double salary, bool creditHistory,
+			double loanAmount, unsigned empYears_, bool approved) :
+			UserInfo(id, age, salary, creditHistory, loanAmount, empYears_),
+			approved_(approved) {};
+
+	//private:
+		bool approved_;
+	};
+
+	
+
 
 
 	class MarketPlaceUser;

@@ -2,6 +2,17 @@
 
 namespace data
 {
+	UserInfo::UserInfo(unsigned id, double age, double salary, bool creditHistory,
+		double loanAmount, unsigned empYears) : id_(id), age_(age), salary_(salary),
+		creditHistory_(creditHistory), loanAmount_(loanAmount), empYears_(empYears) {
+	}
+
+	GeomPoint UserInfo::toGeomPoint() const {
+		return GeomPoint({ age_, salary_, (double)creditHistory_,
+			loanAmount_, (double)empYears_ });
+	}
+
+
 	UserWithoutAge::UserWithoutAge(long unsigned id, double annualIncome,
 		unsigned purchasesPerMonth, double averagePurchase,
 		unsigned loyaltyScore) : id_(id), annualIncome_(annualIncome),
